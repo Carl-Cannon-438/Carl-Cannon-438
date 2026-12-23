@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi all, I'm Carl-Cannon-438 👋
 
-<!--
-**Carl-Cannon-438/Carl-Cannon-438** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer · Automating everything
 
-Here are some ideas to get you started:
+**What do you do outside of code?**
+Loves baking. Will happily debate editor themes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Learning C++ and Julia; Exploring Linux.
+
+**What are you interested in?**
+Mostly self-hosting, clean code and Linux.
+
+**What do you do?**
+I'm a frontend developer. Code. Coffee. Repeat. Based in Raleigh United States.
+
+**What do you work with?**
+Kotlin & Android, Bash, Go & PostgreSQL, SQL, TypeScript, Rust, Python & Django.
+
+_Have a good one!_
